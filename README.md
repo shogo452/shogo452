@@ -29,6 +29,7 @@
 * [CodeBuild-hosted GitHub Actions Runnerの設定例とTips](https://note.com/shogo452/n/n58e294605494)
 * [AWS Cost Explorer MCP Server と Claude Code Actionを用いたインフラコスト分析の自動化](https://note.com/shogo452/n/ne56fb11ea902)
 * [複数のTerraform管理リポジトリに対するClaude CodeおよびCursorの設定の共通化](https://note.com/shogo452/n/naa17d0f01d18)
+* [Amazon Bedrock AgentCoreを用いたSRE Agentの構築と運用](https://note.com/shogo452/n/n5ceb1b673c8d)
 
 ### 登壇資料
 |  日付  |  イベント名  | スライド |
@@ -42,3 +43,4 @@
 |  2023/12/18  | [JAWS-UG 名古屋 2023年 AWS re:Inventの復習](https://jawsug-nagoya.doorkeeper.jp/events/165969) |  [Amazon QuickSightのアップデート - re:Invent 2023 & 2023年ハイライト -](https://speakerdeck.com/shogo452/amazon-quicksightnoatupudeto-re-invent-2023-and-2023nian-hairaito) |
 |  2024/2/21  | [ゆるSRE勉強会 #4](https://yuru-sre.connpass.com/event/306649/) |  [SentryでRailsアプリケーションの エラー監視を始めた話](https://speakerdeck.com/shogo452/sentryderailsapurikesiyonno-erajian-shi-woshi-metahua)
 |  2024/11/29  | [ゆるSRE勉強会 #8](https://yuru-sre.connpass.com/event/332731/) |  [Bytebaseで実現する データベース管理の効率化](https://speakerdeck.com/shogo452/bytebasedeshi-xian-suru-detabesuguan-li-noxiao-lu-hua)
+|  2026/12/19  | [AI Builders Day 2026](https://jawsug.connpass.com/event/401200/)  |  [Amazon Bedrock AgentCoreを用いた SRE Agentの構築と運用](https://speakerdeck.com/shogo452/amazon-bedrock-agentcore-o-mochiita-sre-agent-no-kouchiku-to-unyou-1)
